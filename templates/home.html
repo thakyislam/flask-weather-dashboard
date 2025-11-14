@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard Title</title>
+  </head>
+  <body>
+    <h2>weather dashboard in flask</h2>
+    <form action="{{ url_for('render_results') }}" method="post">
+      Location Zip Code: <input type="text" name="zipCode" required /><br />
+      Country Code:
+      <input
+        type="text"
+        name="country"
+        placeholder="e.g. PL, US"
+        required
+      /><br />
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
